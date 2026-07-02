@@ -1,0 +1,12 @@
+# Ignore Virtual Environments
+venv/
+venv311/
+
+# Ignore Heavy Data and Models
+data/
+models/
+
+# Ignore Python Caches & Notebook checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
